@@ -5,26 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - xiaohe
-  type: vless
-  server: 136.234.179.41
-  port: 443
-  uuid: af74ebba-45ac-42de-93ad-795239baa870
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v9.timama.globalinetforallalwaysandneverbanyoubelieveme.com
-  network: ws
-  ws-opts:
-    path: /v9-timama-globalinetforallalwaysandneverbanyoubelieveme-com-ws
-    headers:
-      Host: 136.234.179.41
-- name: 🇸🇨 SC 02 - xiaohe
   type: ss
   server: 45.207.207.25
   port: 443
   cipher: aes-256-gcm
   password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
   udp: true
+- name: 🇸🇨 SC 02 - xiaohe
+  type: vless
+  server: 154.211.8.7
+  port: 8443
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speed.dulacloud.store
+  network: ws
+  ws-opts:
+    path: /dula?Telegram-WangCai2
+    headers:
+      Host: speed.dulacloud.store
 proxy-groups:
 - name: PROXIES
   type: select
