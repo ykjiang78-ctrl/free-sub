@@ -14,32 +14,18 @@ proxies:
   skip-cert-verify: true
 - name: 🇻🇳 VN 02 - xiaohe
   type: vless
-  server: 221.133.21.135
-  port: 8444
-  uuid: 2144e802-a64f-4261-af53-41309fee1d99
+  server: 188.114.97.1
+  port: 443
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: www.bing.com
+  servername: orc.a56.me
   network: ws
   ws-opts:
-    path: /tk
+    path: /cdnws
     headers:
-      Host: 221.133.21.135
-- name: 🇻🇳 VN 03 - xiaohe
-  type: vless
-  server: 221.133.21.135
-  port: 8444
-  uuid: 2144e802-a64f-4261-af53-41309fee1d99
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.bing.com
-  network: ws
-  ws-opts:
-    path: /tk
-    headers:
-      Host: 221.133.21.135
+      Host: orc.a56.me
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇻🇳 VN 01 - xiaohe
   - 🇻🇳 VN 02 - xiaohe
-  - 🇻🇳 VN 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -55,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇻🇳 VN 01 - xiaohe
   - 🇻🇳 VN 02 - xiaohe
-  - 🇻🇳 VN 03 - xiaohe
 rules:
 - MATCH,PROXIES
