@@ -6,117 +6,29 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   type: vless
-  server: game.celvixo.ir
-  port: 2087
-  uuid: 013c52a7-b703-422f-dd0d-f9abe4ebebb9
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cp.xelzano.ir
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  uuid: 8534ca1c-cecb-49bd-d527-3d836698ed39
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cp.xelzano.ir
-- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  uuid: 356b0b35-7309-4a67-0328-852971eaf316
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cp.xelzano.ir
-- name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  uuid: be0cf7bc-496f-4032-fc2a-112c8c94ce8b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cp.xelzano.ir
-- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  uuid: 2ed3bdc1-1637-4cb7-3df9-7e7a0ccfec78
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cp.xelzano.ir
-- name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
-  type: vless
-  server: 45.92.143.5
+  server: 104.239.72.115
   port: 443
-  uuid: 32161ae2-1a2d-4016-b765-0057247b366c
+  uuid: 50414e45-4c5f-5a45-5553-280b0a7588b1
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
-  servername: b2f3fet.tr2.h1clayd.click
-  client-fingerprint: edge
-- name: 🇹🇷 土耳其 (Turkey) 07 - xiaohe
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  uuid: a5e9a091-262a-48e6-0bc7-977622c228e9
-  udp: true
-  tls: false
-  skip-cert-verify: true
+  servername: 2rzim6eyu4cs.eizekdesu9es.workers.dev
   network: ws
   ws-opts:
-    path: /
+    path: /stream/PANEL_ZEUS/280b0a7588b1/loc-3
     headers:
-      Host: cp.xelzano.ir
+      Host: 2rzim6eyu4cs.eizekdesu9es.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
 rules:
 - MATCH,PROXIES
