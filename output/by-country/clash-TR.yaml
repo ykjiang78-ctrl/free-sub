@@ -5,19 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  type: vless
-  server: 104.239.72.115
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-280b0a7588b1
+  type: ss
+  server: 64.49.13.137
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 2rzim6eyu4cs.eizekdesu9es.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/280b0a7588b1/loc-3
-    headers:
-      Host: 2rzim6eyu4cs.eizekdesu9es.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
