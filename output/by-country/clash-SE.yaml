@@ -5,107 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - xiaohe
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 177.3.209.36
+  port: 443
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: se3.mmgse.dynv6.net
+  network: ws
+  ws-opts:
+    path: /ws-direct-se3
+    headers:
+      Host: se3.mmgse.dynv6.net
 - name: 🇸🇪 SE 02 - xiaohe
-  type: vless
-  server: 177.3.209.36
-  port: 443
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: se3.mmgse.dynv6.net
-  network: ws
-  ws-opts:
-    path: /ws-direct-se3
-    headers:
-      Host: se3.mmgse.dynv6.net
+  servername: ''
 - name: 🇸🇪 SE 03 - xiaohe
-  type: vless
-  server: 177.3.209.36
-  port: 443
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: se3.mmgse.dynv6.net
-  network: ws
-  ws-opts:
-    path: /ws-direct-se3
-    headers:
-      Host: se3.mmgse.dynv6.net
-- name: 🇸🇪 SE 04 - xiaohe
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 05 - xiaohe
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 06 - xiaohe
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 07 - xiaohe
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 08 - xiaohe
   type: ss
   server: 138.199.55.243
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 09 - xiaohe
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 10 - xiaohe
+- name: 🇸🇪 SE 04 - xiaohe
   type: vless
   server: 136.148.214.36
   port: 443
@@ -117,32 +48,33 @@ proxies:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: firefox
-- name: 🇸🇪 SE 11 - xiaohe
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 12 - xiaohe
+- name: 🇸🇪 SE 05 - xiaohe
   type: vless
-  server: 193.23.200.158
+  server: 136.148.214.36
   port: 443
-  uuid: 04d3fe60-e711-45b4-8193-44cbde0e0c4f
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: violetranger.cleanfoodshop.org
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇸🇪 SE 06 - xiaohe
+  type: vless
+  server: 177.3.209.36
+  port: 443
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: se3.mmgse.dynv6.net
   network: ws
   ws-opts:
-    path: /media/ws/
+    path: /ws-direct-se3
     headers:
-      Host: 193.23.200.158
-- name: 🇸🇪 SE 13 - xiaohe
+      Host: se3.mmgse.dynv6.net
+- name: 🇸🇪 SE 07 - xiaohe
   type: vmess
   server: 138.199.55.230
   port: 1270
@@ -153,9 +85,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇪 SE 14 - xiaohe
+- name: 🇸🇪 SE 08 - xiaohe
   type: vmess
-  server: 138.199.55.230
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -163,28 +95,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 15 - xiaohe
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 16 - xiaohe
-  type: vless
-  server: 193.23.200.158
-  port: 443
-  uuid: 04d3fe60-e711-45b4-8193-44cbde0e0c4f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: violetranger.cleanfoodshop.org
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: 193.23.200.158
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -198,14 +109,6 @@ proxy-groups:
   - 🇸🇪 SE 06 - xiaohe
   - 🇸🇪 SE 07 - xiaohe
   - 🇸🇪 SE 08 - xiaohe
-  - 🇸🇪 SE 09 - xiaohe
-  - 🇸🇪 SE 10 - xiaohe
-  - 🇸🇪 SE 11 - xiaohe
-  - 🇸🇪 SE 12 - xiaohe
-  - 🇸🇪 SE 13 - xiaohe
-  - 🇸🇪 SE 14 - xiaohe
-  - 🇸🇪 SE 15 - xiaohe
-  - 🇸🇪 SE 16 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -219,13 +122,5 @@ proxy-groups:
   - 🇸🇪 SE 06 - xiaohe
   - 🇸🇪 SE 07 - xiaohe
   - 🇸🇪 SE 08 - xiaohe
-  - 🇸🇪 SE 09 - xiaohe
-  - 🇸🇪 SE 10 - xiaohe
-  - 🇸🇪 SE 11 - xiaohe
-  - 🇸🇪 SE 12 - xiaohe
-  - 🇸🇪 SE 13 - xiaohe
-  - 🇸🇪 SE 14 - xiaohe
-  - 🇸🇪 SE 15 - xiaohe
-  - 🇸🇪 SE 16 - xiaohe
 rules:
 - MATCH,PROXIES
