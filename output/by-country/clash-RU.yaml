@@ -6,33 +6,17 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: ridge79.nookandladle.xyz
+  server: 80.66.79.158
   port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
-  network: ws
-  ws-opts:
-    path: /api/ridge/r79-nl
-    headers:
-      Host: ridge79.nookandladle.xyz
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  type: vless
-  server: 168.113.137.79
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
-  network: ws
-  ws-opts:
-    path: /api/ridge/r79-nl
-    headers:
-      Host: ridge79.nookandladle.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   type: ss
   server: 130.49.189.158
   port: 43558
@@ -46,7 +30,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,6 +37,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
