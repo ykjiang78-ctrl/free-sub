@@ -5,47 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
-  type: vless
-  server: 140.115.53.51
-  port: 443
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: senflarelink-node-p46avr.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-p46avr.pages.dev
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
-  type: vless
-  server: 140.115.53.51
-  port: 443
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: senflarelink-node-p46avr.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-p46avr.pages.dev
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
-  type: vless
-  server: 140.115.53.51
-  port: 443
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: senflarelink-node-p46avr.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: senflarelink-node-p46avr.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
