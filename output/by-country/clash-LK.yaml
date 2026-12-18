@@ -71,6 +71,19 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 07 - xiaohe
+  type: vless
+  server: 104.26.12.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 08 - xiaohe
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -93,6 +106,7 @@ proxy-groups:
   - 🇱🇰 LK 05 - xiaohe
   - 🇱🇰 LK 06 - xiaohe
   - 🇱🇰 LK 07 - xiaohe
+  - 🇱🇰 LK 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -105,5 +119,6 @@ proxy-groups:
   - 🇱🇰 LK 05 - xiaohe
   - 🇱🇰 LK 06 - xiaohe
   - 🇱🇰 LK 07 - xiaohe
+  - 🇱🇰 LK 08 - xiaohe
 rules:
 - MATCH,PROXIES
