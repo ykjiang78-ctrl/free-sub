@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 158.173.199.6
 - name: 🇮🇸 IS 02 - xiaohe
   type: ss
   server: 158.173.199.18
@@ -46,7 +46,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.199.6
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
