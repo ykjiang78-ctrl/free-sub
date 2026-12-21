@@ -23,6 +23,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  type: ss
+  server: trtn.fusetea.ir
+  port: 4050
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   type: vmess
   server: 168.222.66.15
   port: 11371
@@ -33,36 +40,45 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  type: vless
+  server: 5.78.27.123
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: rcnlhy.qevdul.ir
+- name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
   type: ss
   server: 168.222.66.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
-  type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
-  type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 07 - xiaohe
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 08 - xiaohe
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 09 - xiaohe
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -85,6 +101,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 08 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -97,5 +115,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 08 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 09 - xiaohe
 rules:
 - MATCH,PROXIES
