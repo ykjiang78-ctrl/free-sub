@@ -17,6 +17,13 @@ proxies:
   servername: 5post-gate.x5.ru
   client-fingerprint: chrome
 - name: 🇫🇮 FI 02 - xiaohe
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 03 - xiaohe
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -27,13 +34,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 03 - xiaohe
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
