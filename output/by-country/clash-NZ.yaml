@@ -14,10 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 151.241.36.15
 - name: 🇳🇿 NZ 02 - xiaohe
   type: vmess
-  server: 151.241.36.6
+  server: 151.241.36.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -42,7 +42,7 @@ proxies:
   udp: true
 - name: 🇳🇿 NZ 05 - xiaohe
   type: vmess
-  server: 151.241.36.15
+  server: 151.241.36.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.241.36.15
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
