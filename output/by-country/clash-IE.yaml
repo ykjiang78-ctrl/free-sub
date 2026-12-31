@@ -19,19 +19,16 @@ proxies:
     headers:
       Host: aws23-5f99.ir-learn.com
 - name: 🇮🇪 IE 02 - xiaohe
-  type: vless
-  server: 34.255.236.200
-  port: 443
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  type: vmess
+  server: 151.245.149.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: aws23-5f99.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-    headers:
-      Host: aws23-5f99.ir-learn.com
+  servername: None
 - name: 🇮🇪 IE 03 - xiaohe
   type: vless
   server: 34.255.236.200
@@ -45,18 +42,21 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
-      Host: aws23-5f99.ir-learn.com
+      Host: 34.255.236.200
 - name: 🇮🇪 IE 04 - xiaohe
-  type: vmess
-  server: 151.245.149.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 34.255.236.200
+  port: 443
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: aws23-5f99.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    headers:
+      Host: 34.255.236.200
 - name: 🇮🇪 IE 05 - xiaohe
   type: vmess
   server: 151.245.149.8
@@ -95,10 +95,10 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
-      Host: 34.255.236.200
+      Host: aws23-5f99.ir-learn.com
 - name: 🇮🇪 IE 08 - xiaohe
   type: vless
-  server: 34.255.236.200
+  server: aws23-5f99.ir-learn.com
   port: 443
   uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
   udp: true
@@ -109,7 +109,7 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
-      Host: 34.255.236.200
+      Host: aws23-5f99.ir-learn.com
 - name: 🇮🇪 IE 09 - xiaohe
   type: vless
   server: 63.33.112.153
@@ -140,7 +140,7 @@ proxies:
       Host: 63.33.112.153
 - name: 🇮🇪 IE 11 - xiaohe
   type: vless
-  server: aws23-5f99.ir-learn.com
+  server: 34.255.236.200
   port: 443
   uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
   udp: true
